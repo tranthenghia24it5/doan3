@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "515535675866",
+    "firebase_url": "https://doanck-c7e83-default-rtdb.firebaseio.com",
+    "project_id": "doanck-c7e83",
+    "storage_bucket": "doanck-c7e83.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515535675866:android:282460ea851ce804ba20e3",
+        "android_client_info": {
+          "package_name": "com.pro.foodorder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQyBwPrzG27Q3ibAomaiR4olGHvnD6QD8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
